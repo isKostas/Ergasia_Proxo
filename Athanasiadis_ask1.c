@@ -46,17 +46,17 @@ int main(){
 
 int find_random_numbers(int *table,int random_number){
 
-    int cnt = 0;
+    int counter = 0;
 
     for (int i = 0 ;i < N;i++){
             *table = rand() % 21;
             if (random_number == *table){
-                cnt++;
+                counter++;
             }
             table++;
         }
 
-    return cnt;
+    return counter;
 }
 
 int child_process(int fd_1[],int fd_2[]){
